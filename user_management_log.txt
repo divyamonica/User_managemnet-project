@@ -1,0 +1,21 @@
+2025-09-17 22:28:05 - Set full control permissions for user 'maxtern' on 'C:\Users\maxtern'.
+2025-09-17 22:28:05 - Set full control permissions for user 'rob' on 'C:\Users\rob'.
+2025-09-17 22:29:28 - Set full control permissions for user 'maxtern' on 'C:\Users\maxtern'.
+2025-09-17 22:29:28 - Set full control permissions for user 'rob' on 'C:\Users\rob'.
+2025-09-17 22:30:35 - Set full control permissions for user 'maxtern' on 'C:\Users\maxtern'.
+2025-09-17 22:30:35 - Set full control permissions for user 'rob' on 'C:\Users\rob'.
+2025-09-17 22:30:35 - Home directory 'C:\Users\Anand' created for user 'Anand'.
+2025-09-17 22:30:35 - Set full control permissions for user 'Anand' on 'C:\Users\Anand'.
+2025-09-17 22:30:35 - Home directory 'C:\Users\Rajat' created for user 'Rajat'.
+2025-09-17 22:30:35 - Set full control permissions for user 'Rajat' on 'C:\Users\Rajat'.
+2025-09-17 22:35:09 - Set full control permissions for user 'maxtern' on 'C:\Users\maxtern'.
+2025-09-17 22:35:09 - Set full control permissions for user 'rob' on 'C:\Users\rob'.
+2025-09-17 22:35:09 - Home directory 'C:\Users\Anand' created for user 'Anand'.
+2025-09-17 22:35:09 - Set full control permissions for user 'Anand' on 'C:\Users\Anand'.
+2025-09-17 22:35:09 - Home directory 'C:\Users\Rajat' created for user 'Rajat'.
+2025-09-17 22:35:09 - Set full control permissions for user 'Rajat' on 'C:\Users\Rajat'.
+2025-09-17 22:35:46 - Set full control permissions for user 'maxtern' on 'C:\Users\maxtern'.
+2025-09-17 22:35:46 - Set full control permissions for user 'rob' on 'C:\Users\rob'.
+2025-09-17 22:35:46 - Home directory 'C:\Users\Anand' created for user 'Anand'.
+2025-09-17 22:35:46 - Set full control permissions for user 'Anand' on 'C:\Users\Anand'.
+2025-09-17 22:35:46 - Set full control permissions for user 'Rajat' on 'C:\Users\Rajat'.
